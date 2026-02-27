@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Empty Spaces Montreal</name>
+<Style id="default-normal">
+  <IconStyle><color>ff3644DB</color><scale>1.1</scale>
+    <Icon><href>http://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon>
+  </IconStyle>
+  <LabelStyle><scale>0.0</scale></LabelStyle>
+</Style>
+<Style id="default-highlight">
+  <IconStyle><color>ff3644DB</color><scale>1.1</scale>
+    <Icon><href>http://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon>
+  </IconStyle>
+  <LabelStyle><scale>1.1</scale></LabelStyle>
+</Style>
+<StyleMap id="default">
+  <Pair><key>normal</key><styleUrl>#default-normal</styleUrl></Pair>
+  <Pair><key>highlight</key><styleUrl>#default-highlight</styleUrl></Pair>
+</StyleMap>
+<Folder>
+<name>My Photos</name>
+<Placemark>
+<name>5235 St-Laurent</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0051.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0054.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.524,-73.5952" target="_blank">Google Street View</a><br /><br />For sale/rent: Sale<br /><br />Contact: Jacob  Hayon (CBRE)<br />514-849-6000<br /><br />Last business: gallerie-co.com]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5952,45.524,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5215 St-Laurent</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0056.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0058.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0059.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0060.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5241,-73.5951" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Last business: Royal Cari]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5951,45.5241,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5101 St-Laurent</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0066.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0067.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0068.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2696.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5231,-73.5928" target="_blank">Google Street View</a><br /><br />For sale/rent: Both<br /><br />Contact: Randall Ettinger (Perspective Group, RE mgmnt)<br />514.531.9988 | randall@perspectivegroup.ca<br /><br />Last business: Thai Grill]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5928,45.5231,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>172 Duluth E</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0105.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0104.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5187,-73.5779" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Last business: Tasca Restaurant Bistro]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5779,45.5187,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4128 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0107.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0108.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5211,-73.5773" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Contact: Colliers Intl<br />514-866-1900<br /><br />Last business: Dix Mille Village (2014)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5773,45.5211,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2117 Bleury</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_2590.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2593.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2600.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2591.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2592.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2595.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.521303,-73.577642" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Last business: Bottes Imperial<br /><br />Notes:<br />Would be interesting to research who is was and why it closed ("heritage" business)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.577642,45.521303,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2144 Bleury</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_2601.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5079,-73.5711" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Notes:<br />Stationement Central Inc owns it?]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5711,45.5079,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>2122 Bleury</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_2602.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5079,-73.5709" target="_blank">Google Street View</a><br /><br />For sale/rent: NA]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5709,45.5079,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>5115 St-Laurent</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_2686.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2687.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2690.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5233,-73.5933" target="_blank">Google Street View</a><br /><br />For sale/rent: NA<br /><br />Notes:<br />Marked as for restaurant]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5933,45.5233,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4819 St-Laurent</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/googlemaps4815.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2698.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2697.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5218,-73.59" target="_blank">Google Street View</a><br /><br />For sale/rent: Both<br />SQFT: 6500<br /><br />Contact: Patrice Dansereau (Via Capitale Courtier)<br />514-597-2121 / 514-999-9495<br /><br />Notes:<br />Very large (3 addresses), can be split into 2000 sf, 1500 sf, 2500 sf (4815, 4817 and 4819 St-Laurent)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.59,45.5218,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4561 St-Laurent</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/googlemaps4561.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2700.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5206,-73.5878" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 2200<br /><br />Notes:<br />Can be divided into 1000+1200]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5878,45.5206,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4526 St-Laurent</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_2701.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5205,-73.587" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1800-4000]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.587,45.5205,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4433 St-Laurent</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_2702.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2703.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5196,-73.5857" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Notes:<br />Basement included]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5857,45.5196,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4415 St-Laurent</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_2706.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_2707.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5196,-73.5854" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Contact: Samuel Lai (Sams Real Estate Agency)<br />514-591-5188]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5854,45.5196,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4281 St-Laurent</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_2709.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5185,-73.5835" target="_blank">Google Street View</a><br /><br />For sale/rent: Both<br /><br />Contact: Alexander Patricio (Royal Lepage)<br />514-271-4820<br /><br />Last business: Portus 360<br /><br />Notes:<br />With permit for restaurant and bar]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5835,45.5185,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4160 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160816_094948554 (2)_114.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0111.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0113.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5216,-73.5777" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1931<br />Rent: 30$/p.c.<br /><br />Contact: Realtor<br />514-799-2076<br /><br />Last business: Essence du Papier<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5777,45.5216,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4167 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_0_large_71.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0117.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0119.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5217,-73.5778" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 3800<br />Rent: 10 000 $/mois<br /><br />Contact: Centris, Daniel Mackay (Sutton Groupe Mackay)<br />514-637-9755<br /><br />Last business: Steak Frites<br /><br />Notes:<br />Sous-sol, rez-de-chaussee & 1er etage (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5778,45.5217,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4186 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0114.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0116.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5219,-73.5782" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Last business: Mexx<br /><br />Notes:<br />Interior split off from Mexx?]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5782,45.5219,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4190 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/3e56724b8e3bee13a863f580845e7152.jpeg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/32a7469504d7f78f9179d9b1c049cb28.jpeg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/c23a69ae0b6941c275f25e74cc140a73.jpeg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/43287cf52d94a539c080c8f5987e414f.jpeg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/582b29db060cba3405cedb6d5317ad23.jpeg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/19de09e3b837db3cb738837372cee259.jpeg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5219,-73.5782" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Last business: Mexx<br /><br />Notes:<br />Corner split from Mexx?]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5782,45.5219,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4201 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0120.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0125.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5219,-73.5786" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 3600<br /><br />Contact: Lotus Realty<br />514-502-4362<br /><br />Notes:<br />Facade 19ft, ceiling 16ft]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5786,45.5219,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4235 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_103517543_hdr_137.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0126.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0127.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5221,-73.5786" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 2100<br /><br />Contact: proprietaire:<br />514-995-3028 / 514-998-3825<br /><br />Last business: Paris Pas Cher<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca), RSD sticker]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5786,45.5221,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4257 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_095829240_146.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0128.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0130.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5224,-73.5789" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1300<br /><br />Contact: Proprietaire:<br />514-995-3028 / 514-998-3825<br /><br />Last business: Scarpa Shoes<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5789,45.5224,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4261 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0129.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0131.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5223,-73.5791" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Last business: Chez la fille aux chats salon de the]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5791,45.5223,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4268 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0141.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5223,-73.5798" target="_blank">Google Street View</a><br /><br />For sale/rent: NA<br /><br />Contact: NA<br /><br />Notes:<br />From Google SV: lots of turnover]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5798,45.5223,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4269 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0135.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0136.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5224,-73.5791" target="_blank">Google Street View</a><br /><br />For sale/rent: NA<br /><br />Last business: Michael Kors<br /><br />Notes:<br />RueStDenis.ca]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5791,45.5224,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4275 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0142.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0143.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5223,-73.5796" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Last business: Rockaberry<br /><br />Notes:<br />Restaurant 3 etages tout equipe]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5796,45.5223,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4306 St-Denis</name>
+<description><![CDATA[<br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.522446,-73.579935" target="_blank">Google Street View</a><br /><br />For sale/rent: Both<br /><br />Contact: Plateau Immobilier<br />514-787-1234<br /><br />Last business: Depart en Mer]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.579935,45.522446,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4349 St-Denis</name>
+<description><![CDATA[<br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.522928,-73.580411" target="_blank">Google Street View</a><br /><br />For sale/rent: NA<br /><br />Last business: Chlorophylle<br /><br />Notes:<br />Current business closing down]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.580411,45.522928,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4432 St-Denis</name>
+<description><![CDATA[<br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.523368,-73.582041" target="_blank">Google Street View</a><br /><br />For sale/rent: NA<br /><br />Notes:<br />Unmarked]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.582041,45.523368,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>NA St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0109.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5216,-73.5776" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Notes:<br />RueStDenis.ca]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5776,45.5216,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>NA St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0110.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5215,-73.5775" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1250<br /><br />Notes:<br />Option ajout de sous-sol]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5775,45.5215,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>NA St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0134.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.52226,-73.57922" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Contact: Francois Cournoyer (? Via Google)<br />514-228-7985x104<br /><br />Notes:<br />Across street]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.57922,45.52226,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>NA St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/img_0137.jpg" width="300" /><img src="https://brovalex.github.io/emptyspaces/images/img_0138.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.5223,-73.5793" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Contact: Joshua Hasen (Aurora, Brokers)<br />514-737-6727 / jhasen@auroracanada.com<br /><br />Notes:<br />From Google, probably 514-228-7985x104]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.5793,45.5223,0.0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder>
+<name>Rue Saint-Denis (Scraped)</name>
+<Placemark>
+<name>3801 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_media1_92.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.519467,-73.572573" target="_blank">Google Street View</a><br /><br />For sale/rent: Sale<br />SQFT: 1130<br />Rent: 59 000$<br /><br />Contact: Sutton Quebec<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.572573,45.519467,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3804 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_2015-11-08 10.35.14 (1)_601.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.519204,-73.57294" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1600<br /><br />Contact: Proprietaire:<br />514 971-3710<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.57294,45.519204,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3826 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_24046733_351.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.519331,-73.573218" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1635<br />Rent: 4 000 $/mois<br /><br />Contact: Lena Jean (Sutton): <br />450-662-3036<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.573218,45.519331,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3854 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160816_095629503_118.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.519519,-73.573631" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1750<br /><br />Contact: Proprietaire:<br />514 946-9292, 514 845-6322<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.573631,45.519519,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3891 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20161004_134642072_349.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.520101,-73.573783" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 900<br />Rent: 1 200$/mois<br /><br />Contact: Ahmed (proprietaire):<br />514 946-3910<br /><br />Notes:<br />1er etage (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.573783,45.520101,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3895 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_im_img_20161004_135022386_343_466.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.520124,-73.573958" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 900<br />Rent: 2 000$/mois<br /><br />Contact: Christian:<br />514 559-7675<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.573958,45.520124,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3903 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20161004_135046991000_340.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.520089,-73.574089" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 300<br />Rent: 925$/mois<br /><br />Contact: Christian: <br />514 559-7675<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.574089,45.520089,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3941 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_093411903_120.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.520336,-73.574572" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1200<br />Rent: 3 750$/mois<br /><br />Contact: Veronique Abenhaim (Re/max Action Inc. - Westmount):<br />(514) 991-1697<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.574572,45.520336,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3951 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_093443577_123.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.520527,-73.574612" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1000<br /><br />Contact: Proprietaire:<br />514 993-0908<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.574612,45.520527,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>3957 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_3957_st-denis_104.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.520622,-73.57488" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1300<br /><br />Contact: Proprietaire:<br />514 998-3825<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.57488,45.520622,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4094 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160816_095157977_116.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.520926,-73.576796" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1772<br /><br />Contact: Asgaard<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.576796,45.520926,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4100 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160816_095132281_110.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.520965,-73.576872" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1200<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.576872,45.520965,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4116 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_103928904_hdr_143.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.52105,-73.577031" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 600<br /><br />Contact: Proprietaire:<br />514 578-2131<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.577031,45.52105,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4123 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_093950052_125.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.521465,-73.576984" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1900<br />Rent: 3 500 $/mois<br /><br />Contact: Masoud Nasr (Sutton):<br />514 571-6592<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.576984,45.521465,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4141 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20161004_140955419_345.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.521652,-73.577309" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1300<br />Rent: 3 250$/mois + taxes commerciales<br /><br />Contact: Proprietaire:<br />514 409-0382<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.577309,45.521652,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4156 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_15134471_10210118427104763_55191235_n_592.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.521303,-73.577642" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br /><br />Contact: Peter Tash:<br />514 802-4888<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.577642,45.521303,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4321 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_100210398_131.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.522831,-73.579917" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1950<br /><br />Contact: Mme Tran (Proprietaire):<br />514 331-2172<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.579917,45.522831,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4334 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160816_094525140_108.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.522605,-73.580374" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1500<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.580374,45.522605,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4337 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160816_094049207_112.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.522907,-73.580232" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 968<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.580232,45.522907,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4453 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_100825144_336.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.523764,-73.582103" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 3600<br />Rent: 5 000$/mois<br /><br />Contact: Sam (proprietaire):<br />514 502-4362<br /><br />Notes:<br />1er et 2eme etage (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.582103,45.523764,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4571 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_101545528 (1)_141.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.524581,-73.58387" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1100<br />Rent: 2 500$/mois<br /><br />Contact: Proprietaire:<br />514 288-6891<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.58387,45.524581,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4670 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_102058600_133.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.52485,-73.585356" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1665<br />Rent: 4000$/mois<br /><br />Contact: Sylvain Michaud RE\MAX<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.585356,45.52485,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4695 St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20161004_145745179_347.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.525187,-73.585222" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 1150<br />Rent: 2 750$/mois<br /><br />Contact: Sutton<br /><br />Notes:<br />1er etage (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.585222,45.525187,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4063A St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_093734979_121.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.521077,-73.575984" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 504<br />Rent: 700$/mois<br /><br />Contact: OrangeDev:<br />514 858-3162<br /><br />Notes:<br />Demi sous-sol (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.575984,45.521077,0.0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>4201-C St-Denis</name>
+<description><![CDATA[<img src="https://brovalex.github.io/emptyspaces/images/im_img_20160817_095618624_hdr_135.jpg" width="300" /><br /><a href="http://maps.google.com/maps?q=&amp;layer=c&amp;cbll=45.522152,-73.578325" target="_blank">Google Street View</a><br /><br />For sale/rent: Rent<br />SQFT: 3600<br /><br />Contact: Lotus immobilier:<br />514 502-4362<br /><br />Notes:<br />Rez-de-chaussee (via RueStDenis.ca)]]></description>
+<styleUrl>#default</styleUrl>
+<Point><coordinates>-73.578325,45.522152,0.0</coordinates></Point>
+</Placemark>
+</Folder>
+</Document>
+</kml>

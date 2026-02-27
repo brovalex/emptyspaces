@@ -1,0 +1,4 @@
+original_materials/
+.venv/
+__pycache__/
+*.pyc
